@@ -1,0 +1,139 @@
+{
+  "project": "handoff-kit",
+  "version": "0.1.0",
+  "license": "MIT",
+  "copyright": "Copyright (c) 2026 Studio OYOO",
+  "note": "SHA-256 of every file in the package except this one. The ZIP hash is in the separate verification report.",
+  "files": [
+    {
+      "path": ".claude/skills/handoff-kit/SKILL.md",
+      "bytes": 2902,
+      "sha256": "0e996030fc76b41597e20d7faf5897d036afbb9083dedef66d6d6c34619eb57d"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1068,
+      "sha256": "988032825d2b26b406e0e7084d341f745563c074c6d06a969d2351ab00c882bc"
+    },
+    {
+      "path": "LIMITS.md",
+      "bytes": 3142,
+      "sha256": "de8330f7a52466e5fef5c7387036a441e438e07d7cb8b41f5487a5a347e049c2"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4769,
+      "sha256": "f5dd763cc08653ea5670c0c41115c5eb315a68af284028eafddecc5dba7575b1"
+    },
+    {
+      "path": "docs/SPEC.md",
+      "bytes": 2022,
+      "sha256": "c3cf6a14b134b18e19a39f8aac4c82b4555216b997845b8730c945f47b7891c8"
+    },
+    {
+      "path": "handoff_kit/__init__.py",
+      "bytes": 129,
+      "sha256": "8c1e092b5f920983a954de53b99ab81aa2c818ba5b2150779ae3453207e0eff9"
+    },
+    {
+      "path": "handoff_kit/__main__.py",
+      "bytes": 52,
+      "sha256": "13a1a5b340cdcfc1902b62be90e508c7c71886000d5bf087e7854aadf09fb35e"
+    },
+    {
+      "path": "handoff_kit/check.py",
+      "bytes": 6053,
+      "sha256": "2fbca40345524151f673e337d14cdb689fd3c6f90d040c1ad7089dd765ba73b1"
+    },
+    {
+      "path": "handoff_kit/cli.py",
+      "bytes": 5651,
+      "sha256": "c4591933776fb93b9a991f24b1186abc02d1efacc308d91cc08eec5f52b12a08"
+    },
+    {
+      "path": "handoff_kit/demo.py",
+      "bytes": 4023,
+      "sha256": "fadb7579f918acbfe48097cdf716575cf17bb120b45cd920d3ad3056f586e36d"
+    },
+    {
+      "path": "handoff_kit/model.py",
+      "bytes": 6824,
+      "sha256": "0c8877c2856a76405353a8387781b05a6630b4961080e4fe95af93570d7fc016"
+    },
+    {
+      "path": "handoff_kit/render.py",
+      "bytes": 11251,
+      "sha256": "0d7acfcc99164af6115e37b8c81e1ed6859badf7a8d8069b83adff2073f697b5"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 607,
+      "sha256": "1cc44bb1284a1ae8a040a88281eac0af047c07f70c482882836f63d47d94f412"
+    },
+    {
+      "path": "samples/TEST_FITTIZIO_fuori_cartella.txt",
+      "bytes": 20,
+      "sha256": "78faa4509d876f0f8977748589ac0b44dc61a7870bdd4cfe51a5536d3a56d23a"
+    },
+    {
+      "path": "samples/TEST_FITTIZIO_lavoro/TEST_FITTIZIO_documento_01.txt",
+      "bytes": 69,
+      "sha256": "5c0cc3be80e16b763d6eb08ec3f8ed86b6e214372b5f5861b545f4f96afd8b86"
+    },
+    {
+      "path": "samples/TEST_FITTIZIO_lavoro/TEST_FITTIZIO_documento_02.txt",
+      "bytes": 46,
+      "sha256": "fa74b94a737f34f129282c60fcc1d74af91ae58cf83facefd3eacf4f75dce8e6"
+    },
+    {
+      "path": "samples/TEST_FITTIZIO_lavoro/TEST_FITTIZIO_log.txt",
+      "bytes": 44,
+      "sha256": "06717f77759c2f4061b756f30dff819febd07015c62dc3263acafa0f11a3b8eb"
+    },
+    {
+      "path": "samples/TEST_FITTIZIO_lavoro/TEST_FITTIZIO_output_test.txt",
+      "bytes": 82,
+      "sha256": "3ef2a3663ce1542fd0cd16a511d6e03a7388173f17483a1b3ab3adf4a8a140e7"
+    },
+    {
+      "path": "samples/TEST_FITTIZIO_lavoro/handoff.toml",
+      "bytes": 2215,
+      "sha256": "4eaa5c9de9f1621872cfa55f75a05918f15b4f6a9b9f91b477339d8f7e6fc7cf"
+    },
+    {
+      "path": "samples/card-en.md",
+      "bytes": 2967,
+      "sha256": "000ab5bd754f356b8a530ba9add6b05658ccae54a1051a2aee49e0e24b1b3b19"
+    },
+    {
+      "path": "samples/card-it.md",
+      "bytes": 3151,
+      "sha256": "6d67c94f1793133801f489d303754fafa5ef43c905dc82d0d7810f18092a3dea"
+    },
+    {
+      "path": "samples/card.json",
+      "bytes": 4298,
+      "sha256": "065d7f55405b9726c2663d20faabd47c09233d6d873d4a4f3675ee9c61667f30"
+    },
+    {
+      "path": "tests/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tests/helpers.py",
+      "bytes": 459,
+      "sha256": "95002f2149c27c8fa6258b0526cd5a6f74f9333f5d8fc6453e80e05d297d66e2"
+    },
+    {
+      "path": "tests/test_check.py",
+      "bytes": 6871,
+      "sha256": "639f5ceaa795fe5e79bea33d630aec25457870816656944b78ca2843d4bd174b"
+    },
+    {
+      "path": "tests/test_cli.py",
+      "bytes": 7021,
+      "sha256": "dc9d6c6cdeb560884b62f5aaf40a4abd0d014d96a135f44644df2b8271b45954"
+    }
+  ]
+}
